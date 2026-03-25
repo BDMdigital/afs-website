@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Air Freight Services, Inc. — Houston IAH Station | BTX Global Logistics</title>
+  <meta name="description" content="Air Freight Services, Inc. is the BTX Global Logistics IAH station serving the Houston area. Domestic and international air freight, ground services, white glove delivery, warehousing, and customs brokerage.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Inter', -apple-system, sans-serif; color: #1a1a1a; background: #fff; line-height: 1.6; }
+    a { color: #c41e2a; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    img { max-width: 100%; }
+
+    /* Header */
+    .header {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 16px 48px; border-bottom: 1px solid #eee; background: #fff;
+      position: sticky; top: 0; z-index: 100;
+    }
+    .header-logo { height: 60px; }
+    .header-nav { display: flex; gap: 28px; align-items: center; }
+    .header-nav a { font-size: 14px; font-weight: 500; color: #333; }
+    .header-nav a:hover { color: #c41e2a; text-decoration: none; }
+    .header-cta {
+      background: #c41e2a; color: #fff; padding: 10px 24px; border-radius: 6px;
+      font-weight: 600; font-size: 14px; transition: background 0.2s;
+    }
+    .header-cta:hover { background: #a3161f; text-decoration: none; color: #fff; }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+      color: #fff; text-align: center; padding: 100px 24px 80px;
+    }
+    .hero h1 { font-size: 48px; font-weight: 800; margin-bottom: 16px; line-height: 1.15; }
+    .hero h1 span { color: #c41e2a; }
+    .hero p { font-size: 20px; color: rgba(255,255,255,0.8); max-width: 700px; margin: 0 auto 12px; }
+    .hero-sub { font-size: 15px; color: rgba(255,255,255,0.6); margin-bottom: 36px; }
+    .hero-btns { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+    .btn-primary {
+      background: #c41e2a; color: #fff; padding: 14px 32px; border-radius: 8px;
+      font-weight: 600; font-size: 16px; transition: all 0.2s; display: inline-block;
+    }
+    .btn-primary:hover { background: #a3161f; text-decoration: none; color: #fff; transform: translateY(-1px); }
+    .btn-outline {
+      border: 2px solid rgba(255,255,255,0.3); color: #fff; padding: 12px 32px; border-radius: 8px;
+      font-weight: 600; font-size: 16px; transition: all 0.2s; display: inline-block;
+    }
+    .btn-outline:hover { border-color: #fff; text-decoration: none; color: #fff; }
+
+    /* Section */
+    .section { padding: 80px 48px; max-width: 1200px; margin: 0 auto; }
+    .section-gray { background: #f8f9fa; }
+    .section-title { font-size: 32px; font-weight: 700; margin-bottom: 8px; text-align: center; }
+    .section-subtitle { font-size: 16px; color: #666; text-align: center; margin-bottom: 48px; max-width: 600px; margin-left: auto; margin-right: auto; }
+
+    /* Services Grid */
+    .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
+    .service-card {
+      background: #fff; border: 1px solid #eee; border-radius: 12px; padding: 32px;
+      transition: all 0.2s;
+    }
+    .section-gray .service-card { background: #fff; }
+    .service-card:hover { border-color: #c41e2a; box-shadow: 0 4px 20px rgba(196,30,42,0.08); transform: translateY(-2px); }
+    .service-icon { font-size: 32px; margin-bottom: 16px; }
+    .service-card h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+    .service-card p { font-size: 14px; color: #666; line-height: 1.7; }
+
+    /* About */
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+    .about-text h2 { font-size: 32px; font-weight: 700; margin-bottom: 16px; }
+    .about-text p { font-size: 16px; color: #555; margin-bottom: 16px; }
+    .about-stats { display: flex; gap: 40px; margin-top: 32px; }
+    .stat-item h3 { font-size: 36px; font-weight: 800; color: #c41e2a; }
+    .stat-item p { font-size: 13px; color: #888; font-weight: 500; text-transform: uppercase; letter-spacing: 0.5px; }
+
+    /* Industries */
+    .industries-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
+    .industry-tag {
+      background: #fff; border: 1px solid #eee; border-radius: 8px; padding: 16px 20px;
+      font-size: 14px; font-weight: 500; text-align: center; transition: all 0.2s;
+    }
+    .industry-tag:hover { border-color: #c41e2a; color: #c41e2a; }
+
+    /* Contact */
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+    .contact-info h3 { font-size: 20px; font-weight: 700; margin-bottom: 16px; }
+    .contact-item { display: flex; gap: 12px; margin-bottom: 20px; align-items: flex-start; }
+    .contact-item .icon { font-size: 20px; flex-shrink: 0; margin-top: 2px; }
+    .contact-item strong { font-size: 13px; text-transform: uppercase; letter-spacing: 0.5px; color: #888; display: block; margin-bottom: 2px; }
+    .contact-item span { font-size: 15px; color: #333; }
+    .contact-map {
+      border-radius: 12px; overflow: hidden; border: 1px solid #eee; min-height: 300px;
+    }
+    .contact-map iframe { width: 100%; height: 100%; min-height: 300px; border: 0; }
+
+    /* BTX Banner */
+    .btx-banner {
+      background: #1a1a2e; text-align: center; padding: 40px 24px;
+    }
+    .btx-banner p { color: rgba(255,255,255,0.7); font-size: 15px; margin-bottom: 12px; }
+    .btx-banner a { color: #fff; font-weight: 600; font-size: 16px; }
+
+    /* Footer */
+    .footer {
+      background: #111; color: rgba(255,255,255,0.5); text-align: center;
+      padding: 24px; font-size: 13px;
+    }
+    .footer a { color: rgba(255,255,255,0.7); }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .header { padding: 12px 20px; }
+      .header-nav { display: none; }
+      .hero { padding: 60px 20px 50px; }
+      .hero h1 { font-size: 30px; }
+      .hero p { font-size: 16px; }
+      .section { padding: 48px 20px; }
+      .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 32px; }
+      .about-stats { gap: 24px; }
+      .stat-item h3 { font-size: 28px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <img src="logo.png" alt="Air Freight Services, Inc." class="header-logo">
+    <nav class="header-nav">
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#industries">Industries</a>
+      <a href="#contact">Contact</a>
+      <a href="https://www.btxglobal.com" target="_blank">BTX Global →</a>
+      <a href="mailto:IAH@btxglobal.com" class="header-cta">Get a Quote</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Houston's Trusted <span>Freight Partner</span></h1>
+    <p>Air Freight Services, Inc. is the BTX Global Logistics IAH station — providing reliable, time-sensitive transportation by air, land, and sea from Houston to anywhere in the world.</p>
+    <p class="hero-sub">DBA BTX Global Logistics</p>
+    <div class="hero-btns">
+      <a href="mailto:IAH@btxglobal.com" class="btn-primary">Request a Quote</a>
+      <a href="https://www.btxglobal.com" target="_blank" class="btn-outline">Visit BTX Global</a>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section-gray" id="services">
+    <div class="section">
+      <h2 class="section-title">Our Services</h2>
+      <p class="section-subtitle">Full-service logistics solutions backed by the BTX Global network — from same-day air freight to white glove delivery.</p>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">✈️</div>
+          <h3>Domestic Air Freight</h3>
+          <p>Next-flight-out, same-day, and overnight air freight across the U.S. Priority handling for time-critical shipments from IAH and all major airports.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🌍</div>
+          <h3>International Air Freight</h3>
+          <p>Global shipping to and from any destination worldwide. Import/export expertise, customs coordination, and door-to-door international logistics.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🚛</div>
+          <h3>Ground Services</h3>
+          <p>Local cartage, dedicated trucking, and final-mile delivery throughout the Houston metro area and across Texas.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🚢</div>
+          <h3>Sea Freight</h3>
+          <p>Full container load (FCL) and less-than-container load (LCL) ocean freight with port-to-door service through the Port of Houston.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🤝</div>
+          <h3>White Glove Delivery</h3>
+          <p>Commercial (B2B) and residential (B2C) white glove services including inside delivery, unpacking, installation, and debris removal.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">📦</div>
+          <h3>Warehousing & Distribution</h3>
+          <p>Secure warehouse facilities for inventory management, kitting, pick-and-pack, retail distribution, and e-commerce fulfillment.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">📋</div>
+          <h3>Customs Brokerage</h3>
+          <p>Licensed customs brokerage for import/export compliance, classification, documentation, and clearance through U.S. Customs.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🏗️</div>
+          <h3>Specialized & Project Cargo</h3>
+          <p>Oversized, heavy-haul, trade show, charter, and project logistics. Tailored solutions for complex shipments of any size or weight.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🔄</div>
+          <h3>Asset Recovery</h3>
+          <p>Equipment retrieval, decommissioning logistics, and reverse supply chain management for end-of-life or relocated assets.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="about-grid">
+      <div class="about-text">
+        <h2>Your Local BTX Global Station</h2>
+        <p>Air Freight Services, Inc. operates as the BTX Global Logistics IAH station, serving the greater Houston area and beyond. As a locally owned and operated station, we combine the global reach and resources of the BTX network with hands-on, personalized service.</p>
+        <p>Our team provides creative logistics solutions regardless of the shape, size, or weight of your cargo. From time-critical air freight to full-service warehousing, we're your single point of contact for all shipping needs.</p>
+        <p>With BTX Global's 45+ years of experience and strategically located branches across North America, we deliver reliable transportation services to customers around the world.</p>
+        <div class="about-stats">
+          <div class="stat-item">
+            <h3>45+</h3>
+            <p>Years of Experience</p>
+          </div>
+          <div class="stat-item">
+            <h3>IAH</h3>
+            <p>Houston Station</p>
+          </div>
+          <div class="stat-item">
+            <h3>24/7</h3>
+            <p>Support Available</p>
+          </div>
+        </div>
+      </div>
+      <div style="text-align: center; padding: 40px;">
+        <img src="logo.png" alt="AFS Inc Logo" style="max-width: 360px; opacity: 0.9;">
+      </div>
+    </div>
+  </section>
+
+  <!-- Industries -->
+  <section class="section-gray" id="industries">
+    <div class="section">
+      <h2 class="section-title">Industries We Serve</h2>
+      <p class="section-subtitle">Specialized logistics experience across a wide range of industries.</p>
+      <div class="industries-grid">
+        <div class="industry-tag">✈️ AOG / Aerospace & Aviation</div>
+        <div class="industry-tag">🚗 Automotive</div>
+        <div class="industry-tag">💻 Electronics & Medical Equipment</div>
+        <div class="industry-tag">🖼️ Fine Art & High Value</div>
+        <div class="industry-tag">🎰 Gaming</div>
+        <div class="industry-tag">⛽ Oil, Gas & Wind Energy</div>
+        <div class="industry-tag">🎖️ Government / Military / Defense</div>
+        <div class="industry-tag">🏥 Life Sciences</div>
+        <div class="industry-tag">🛍️ Retail & E-Commerce</div>
+        <div class="industry-tag">🌊 Humanitarian / Relief Aid</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section" id="contact">
+    <h2 class="section-title">Contact Us</h2>
+    <p class="section-subtitle">Reach out to the AFS Houston team for quotes, questions, or to discuss your logistics needs.</p>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3>Air Freight Services, Inc.</h3>
+        <div class="contact-item">
+          <span class="icon">📧</span>
+          <div>
+            <strong>Email</strong>
+            <span><a href="mailto:IAH@btxglobal.com">IAH@btxglobal.com</a></span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span class="icon">📍</span>
+          <div>
+            <strong>Location</strong>
+            <span>Houston, Texas (IAH)</span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span class="icon">🌐</span>
+          <div>
+            <strong>BTX Global Network</strong>
+            <span><a href="https://www.btxglobal.com" target="_blank">www.btxglobal.com</a></span>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span class="icon">🏢</span>
+          <div>
+            <strong>DBA</strong>
+            <span>BTX Global Logistics</span>
+          </div>
+        </div>
+      </div>
+      <div class="contact-map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d110988.94588805791!2d-95.5264791!3d29.9844392!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8640b8b4488d8501%3A0xca0d02def365053b!2sGeorge%20Bush%20Intercontinental%20Airport!5e0!3m2!1sen!1sus!4v1" allowfullscreen loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- BTX Banner -->
+  <div class="btx-banner">
+    <p>Air Freight Services, Inc. operates as a station of BTX Global Logistics</p>
+    <a href="https://www.btxglobal.com" target="_blank">Visit BTX Global → www.btxglobal.com</a>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2026 Air Freight Services, Inc. All rights reserved. | DBA <a href="https://www.btxglobal.com" target="_blank">BTX Global Logistics</a></p>
+  </footer>
+
+</body>
+</html>
